@@ -12,4 +12,4 @@ I'm a BCA graduate(2026) currently learning Data Analytics and Data Science, dev
 - 🤔 I’m looking for help with Github.
 - 💬 Ask me about Excel,Data Analysis,Python.
 - 📫 How to reach me: https://www.linkedin.com/in/sarika-p-372b44383
-- 
+  
